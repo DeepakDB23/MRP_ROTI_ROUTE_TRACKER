@@ -37,7 +37,7 @@ STORE_REGION_MAPPING = {
     # Added Brampton to the West route
     "West": ["Jane", "Stockyard", "Bloor", "Stoney Creek", "Burlington", "Oakville", "Niagara", "Dundas", "Waterloo", "Woodstock", "London", "Brampton"],
     "North": ["Vaughan", "Bradford", "NewMarket"],
-    "Downtown": ["King", "Momo-King", "Queen", "Harbour", "Harlow", "Maverick", "Momo-Downtown", "Bayview", "Uptown", "Leslie","CSK"], # Added CSK
+    "Downtown": ["King", "Momo-King", "Queen", "Harbour", "Harlow", "Maverick", "Momo-Downtown", "Bayview", "Uptown", "Leslie", "CSK"], # added CSK 
     "Chai Stop": ["Lakeshore - CS", "Harbourfront - CS"],
     # changed the name from other to Central
     "Central": ["Veggie Paradise", "Rexdale"],

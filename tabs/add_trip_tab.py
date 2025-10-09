@@ -77,6 +77,10 @@ def display_add_trip_tab():
     all_stores_flat = sorted(
         [store for region_stores in store_mapping.values() for store in region_stores])
 
+    # --- Store previous vehicle to detect changes ---
+    if 'add_trip_previous_vehicle' not in st.session_state:
+        st.session_state.add_trip_previous_vehicle = ""
+
     selected_vehicle = st.selectbox(
         "Vehicle:",
         options=VEHICLE_OPTIONS,
@@ -86,8 +90,22 @@ def display_add_trip_tab():
     )
 
     latest_end_km_value = 0
+    # --- Logic to update Start KM when vehicle changes ---
+    if selected_vehicle != st.session_state.add_trip_previous_vehicle:
+        st.session_state.add_trip_previous_vehicle = selected_vehicle
+        if selected_vehicle:
+            latest_end_km_value = get_latest_end_km(selected_vehicle)
+            # Manually update the session state for the number_input
+            st.session_state.add_start_km_input = latest_end_km_value if latest_end_km_value > 0 else 0
+            st.session_state.latest_end_km_value_cache = latest_end_km_value
+        else:
+        # Removed st.rerun(); rely on widget state for updates
+            st.session_state.latest_end_km_value_cache = 0
+        st.rerun() # Rerun to apply the new default value to the input widget
+
+    # Use cached value if available, otherwise compute
     if selected_vehicle and selected_vehicle != "":
-        latest_end_km_value = get_latest_end_km(selected_vehicle)
+        latest_end_km_value = st.session_state.get("latest_end_km_value_cache", get_latest_end_km(selected_vehicle))
         if latest_end_km_value > 0:
             st.markdown(
                 f"The latest End KM recorded for **{selected_vehicle}** is: **{latest_end_km_value}**")
@@ -98,7 +116,8 @@ def display_add_trip_tab():
         st.markdown(
             "*(Select a Vehicle above to see its latest recorded End KM)*")
 
-    start_km_default = latest_end_km_value if latest_end_km_value > 0 else 0
+    # The default value is now primarily controlled by the session state logic above
+    start_km_default = st.session_state.get('add_start_km_input', 0)
 
     with st.form("add_trip_form"):
         add_date = st.date_input(
@@ -107,7 +126,6 @@ def display_add_trip_tab():
         add_start_km_input = st.number_input(
             "Start KM:",
             min_value=0,
-            value=start_km_default,
             step=1,
             key="add_start_km_input"
         )
