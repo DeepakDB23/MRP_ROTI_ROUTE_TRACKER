@@ -39,4 +39,4 @@ elif chosen_tab == "View Records":
     view_records_tab.display_view_records_tab()
 
 st.markdown("---")
-st.markdown("Engineered by MRP Boyz, 👨‍💻 by DB23 ", unsafe_allow_html=True)
+st.markdown("Engineered by MRP Boyz, 👨‍💻 by kumbidi ", unsafe_allow_html=True)
