@@ -126,7 +126,6 @@ def display_add_trip_tab():
         add_start_km_input = st.number_input(
             "Start KM:",
             min_value=0,
-            value=start_km_default,
             step=1,
             key="add_start_km_input"
         )
