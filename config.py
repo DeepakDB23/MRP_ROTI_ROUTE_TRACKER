@@ -35,7 +35,7 @@ STORE_REGION_MAPPING = {
     # Added Pickering, Whitby
     "East": ["Woodside", "Kennedy Commons", "Scarborough" "Oshawa"], #del Ajax
     # Added Brampton to the West route
-    "West": [ "Stoney Creek", "Burlington" "Niagara", "Dundas", "Waterloo", "London", "Brampton","Etobicoke"], # added Etobicoke
+    "West": [ "Stoney Creek", "Burlington", "Niagara", "Dundas", "Waterloo", "London", "Brampton","Etobicoke"], # added Etobicoke
     "North": ["Vaughan", "Bradford", "NewMarket"],
     "Downtown": ["King", "Momo-King", "Queen", "Harbour", "Harlow", "Maverick", "Momo-Downtown", "Bayview", "Uptown", "Leslie", "CSK", "Stockyard"],  # added CSK, stockyard
     "Chai Stop": ["Lakeshore - CS", "Harbourfront - CS"],
