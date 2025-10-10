@@ -301,7 +301,6 @@ def add_trip(date, vehicle, start_km, end_km, driver, route_list, remarks):
 
 # --- Update Existing Trip Function ---
 
-
 def update_trip(trip_id, date, vehicle, start_km, end_km, driver, route_list, remarks, edited_by, fleet_change):
     """Updates an existing trip and recalculates accumulated KM for the vehicle."""
     if end_km < start_km:
