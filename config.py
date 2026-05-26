@@ -33,12 +33,12 @@ DRIVER_OPTIONS = ["", "Georgekutty", "Cliffy", "Adwaith", "Aliyas",
 # Store region mapping (Added 5 new locations)
 STORE_REGION_MAPPING = {
     # Added Pickering, Whitby
-    "East": ["Woodside", "Kennedy Commons", "Scarborough" "Oshawa"], #del Ajax
+    "East": ["Woodside", "Kennedy Commons", "Scarborough","Oshawa"], #del Ajax
     # Added Brampton to the West route
-    "West": [ "Stoney Creek", "Burlington", "Niagara", "Dundas", "Waterloo", "London", "Brampton","Etobicoke"], # added Etobicoke
-    "North": ["Vaughan", "Bradford", "NewMarket"],
-    "Downtown": ["King", "Momo-King", "Queen", "Harbour", "Momo-Downtown", "Bayview", "Uptown", "Leslie", "CSK", "Stockyard"],  # removed harlow and maveric
-    "Chai Stop": ["Lakeshore - CS", "Harbourfront - CS", "Brampton - CS"],
+    "West": [ "Stoney Creek", "Burlington","Niagara", "Dundas", "Waterloo", "London", "Brampton","Etobicoke"], # added Etobicoke
+    "North": ["Vaughan", "Bradford", "New Market"],
+    "Downtown": ["King", "Momo-King", "Queen", "Harbour", "Harlow", "Maverick", "Momo-Downtown", "Bayview", "Uptown", "Leslie", "CSK", "Stockyard"],  # added CSK, stockyard
+    "Chai Stop": ["Lakeshore - CS", "Harbourfront - CS"],
     # changed the name from other to Central
     "Central": ["Veggie Paradise", "Rexdale"],
     # Added Rexdale list
