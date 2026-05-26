@@ -42,7 +42,10 @@ STORE_REGION_MAPPING = {
     # changed the name from other to Central
     "Central": ["Veggie Paradise", "Rexdale"],
     # Added Rexdale list
-    "Missisauga": ["Dixie", "Mississauga", "Square One", "Hakka Mississauga"]
+    "Missisauga": ["Dixie", "Mississauga", "Square One", "Hakka Mississauga"],
+    # Added New locations 
+    "Madras Mami":["Madras Mami - Brampton"],
+    "Biriyani & BBQ": ["Biriyani & BBQ"]
 }
 
 # Google Sheets Configuration
